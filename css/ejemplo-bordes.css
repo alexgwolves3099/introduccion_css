@@ -1,0 +1,22 @@
+.background{
+    background-color: bisque;
+}
+.ejemplo_borde_color_de_fondo{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.ejemplo_borde_redondeado{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.ejemplo_borde_con_imagen_de_fondo{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background-image: url(https://img3.wallspic.com/previews/1/9/8/2/4/142891/142891-graficos-rojo-fila-luz-espacio-x750.jpg);
+}

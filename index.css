@@ -1,0 +1,24 @@
+.background{
+    background-color: antiquewhite;
+}
+.unordered-list{
+    list-style: disc;
+}
+.ordered-list{
+    list-style: lower-latin;
+}
+.tamañoimg{
+    width: 300px;
+}
+.tamañocomentario-img{
+    width: 350px;
+}
+.topnav a{
+    color: white;
+}
+.topnav{
+    text-align: center;
+}
+.topnav a:hover{
+    background-color: #999;
+}
